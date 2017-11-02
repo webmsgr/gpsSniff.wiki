@@ -1,1 +1,7 @@
-Just run the program and adjust the input until It doesn't roll over until a second request
+run:
+    gps locate
+
+and count every line after
+    Finding Position...
+
+that's how many
