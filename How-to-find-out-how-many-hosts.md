@@ -1,7 +1,7 @@
 run:
-    gps locate
+`gps locate`
 
 and count every line after
-    Finding Position...
+    `Finding Position...`
 
 that's how many
